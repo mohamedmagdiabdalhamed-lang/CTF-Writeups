@@ -101,12 +101,6 @@ Further reading: [judgment text, Ram Narain Popli v. CBI](https://www.caseon.in/
 
 ## Flag
 
-```
-CyberHx{dalal_br_mirdha_venkitaramanan_shah}
-```
-
 ## Lessons learned
 
 - Exact-phrase searches can be too narrow; try removing quotes or changing the wording.
-- An AI answer is a lead, not proof. Confirm it against the primary document.
-- AI assistants were used for guidance while solving this challenge.
