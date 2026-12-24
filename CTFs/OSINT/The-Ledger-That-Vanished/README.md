@@ -99,8 +99,6 @@ Further reading: [judgment text, Ram Narain Popli v. CBI](https://www.caseon.in/
 
 **Token:** `shah`
 
-## Flag
-
 ## Lessons learned
 
 - Exact-phrase searches can be too narrow; try removing quotes or changing the wording.
