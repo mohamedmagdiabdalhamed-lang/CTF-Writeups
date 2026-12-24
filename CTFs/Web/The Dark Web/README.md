@@ -62,7 +62,7 @@ Some applications accidentally leave "Debug Mode" enabled in production. This mo
 - System architecture information.
 
 ### How we knew the fragment was here
-The challenge hint explicitly stated that "some employees left Debug Mode enabled." This points directly to checking any status/health-check Endpoint, since these are usually the first place Debug gets turned on.
+The challenge hint explicitly stated that ""Half the staff still leave debug on"" This points directly to checking any status/health-check Endpoint, since these are usually the first place Debug gets turned on.
 
 ### The command
 ```bash
@@ -108,7 +108,8 @@ The text `internal_` is just a descriptive prefix, while the suffix `62d3` is th
 ## Fragment 2 — Disguised Session Cookies
 
 ### The idea behind this part
-The hint says: *"The session cookies are dressed up as tracking data"* — meaning the site uses a cookie whose visible appearance suggests it's just a tracking cookie, but its real content is tied to the user's session.
+The hint says: *"the session cookies are dressed
+up as tracking junk"* — meaning the site uses a cookie whose visible appearance suggests it's just a tracking cookie, but its real content is tied to the user's session.
 
 Cookies are small pieces of data the browser stores and automatically sends with every request to the server, usually used to track session state or user preferences.
 
